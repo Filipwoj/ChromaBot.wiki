@@ -1,4 +1,4 @@
-#Welcome to the ChromaBot wiki!#
+# Welcome to the ChromaBot wiki! #
 In this Wiki you can learn every single command and or facts!
 commands list
 ```
